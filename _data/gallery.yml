@@ -1,6 +1,8 @@
-# The Cabinet of Curiosities, shown on /personal/ in this order.
+# The Cabinet of Curiosities, shown on /personal/cabinet/ newest first
+# (the last item in this file is the first on the page).
 #
-# To add an item: put the image in assets/img/gallery/, then add a block:
+# To add an item: put the image in assets/img/gallery/, then add a block
+# at the END of this file:
 #
 # - image: my_photo.jpg
 #   title: Short title
@@ -132,4 +134,9 @@
   title: To care so much
 
 - image: delivery_photo.webp
-  title: Delivery photo
+  title: 
+
+- image: mark-e-smith.jpg
+  title: "Mark E. Smith (1957-2018)"
+  caption: >
+    "I wrote about what was around me; that was the whole point – to get down the experiences, scenes, people, etc. But some people are so daft they don’t understand that writing about Prestwich is just as valid as Dante writing about his inferno."
