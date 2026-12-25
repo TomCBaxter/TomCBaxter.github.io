@@ -104,7 +104,7 @@ git rm -rf .                    # empty the working folder (old site is safe on 
 
 - Create `index.html` with just a heading and a paragraph about me.
 - Add an empty file called `.nojekyll`, which tells GitHub to serve files as-is, without building.
-- Push, then in Settings → Pages set Source to **Deploy from a branch**, branch `minimal`, folder `/ (root)`. Visit TomCBaxter.github.io.
+- Push, then in Settings → Pages set Source to **Deploy from a branch**, branch `main`, folder `/ (root)`. Visit TomCBaxter.github.io.
 - Lesson: a website is just files that a server sends to a browser.
 
 **Step 2: add `style.css`**
